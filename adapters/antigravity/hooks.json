@@ -1,0 +1,16 @@
+{
+  "security-guidance-scanner": {
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ./scripts/run-scanner.sh --hook-antigravity",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

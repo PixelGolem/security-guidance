@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 198" width="880" height="198" role="img" aria-label="Token Budget — 10-Tile Waffle Scale (1 tile = 100 tokens, 1000 token max)">
+  <rect width="880" height="198" rx="6" fill="#f4f4f0" stroke="#d6d3d1" stroke-width="1.2"/>
+  <text x="24" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="800" fill="#1c1917">Token Budget — 10-Tile Waffle Scale</text>
+  <text x="24" y="50" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#57534e">1 tile = 100 tokens · 1000-token illustrative reference scale</text>
+
+  <!-- Row 1: Python hook (0 tok) -->
+  <text x="24" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#1c1917">Python hook</text>
+  <g transform="translate(180,68)">
+    <rect x="0" y="0" width="46" height="24" fill="#cffafe" stroke="#0e7490" stroke-width="1.5"/>
+    <rect x="52" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/><rect x="104" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+    <rect x="156" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/><rect x="208" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+    <rect x="260" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/><rect x="312" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+    <rect x="364" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/><rect x="416" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+    <rect x="468" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+  </g>
+  <text x="716" y="85" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0e7490">0 tok (local)</text>
+
+  <!-- Row 2: Always-on rule (~400 tok) -->
+  <text x="24" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#1c1917">Always-on rule</text>
+  <g transform="translate(180,108)">
+    <rect x="0" y="0" width="46" height="24" fill="#d97706" stroke="#b45309" stroke-width="1.2"/>
+    <rect x="52" y="0" width="46" height="24" fill="#d97706" stroke="#b45309" stroke-width="1.2"/>
+    <rect x="104" y="0" width="46" height="24" fill="#d97706" stroke="#b45309" stroke-width="1.2"/>
+    <rect x="156" y="0" width="46" height="24" fill="#d97706" stroke="#b45309" stroke-width="1.2"/>
+    <rect x="208" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/><rect x="260" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+    <rect x="312" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/><rect x="364" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+    <rect x="416" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/><rect x="468" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+  </g>
+  <text x="716" y="125" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700" fill="#b45309">~400 tok / turn</text>
+
+  <!-- Row 3: Audit skill (0 idle) -->
+  <text x="24" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#1c1917">Audit skill (idle)</text>
+  <g transform="translate(180,148)">
+    <rect x="0" y="0" width="46" height="24" fill="#cffafe" stroke="#0e7490" stroke-width="1.5"/>
+    <rect x="52" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/><rect x="104" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+    <rect x="156" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/><rect x="208" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+    <rect x="260" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/><rect x="312" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+    <rect x="364" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/><rect x="416" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+    <rect x="468" y="0" width="46" height="24" fill="#fcfcfa" stroke="#d6d3d1"/>
+  </g>
+  <text x="716" y="165" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0e7490">0 tok idle</text>
+</svg>

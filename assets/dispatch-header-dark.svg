@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 128" width="880" height="128" role="img" aria-label="security-guidance — Python 3.8+, MIT License">
+  <rect width="880" height="128" fill="#0d1117"/>
+  <rect x="0" y="124" width="880" height="4" fill="#fb7185"/>
+  <text x="8" y="32" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#fb7185">PYTHON 3.8+ · LOCAL HOOK · MIT LICENSE</text>
+  <text x="8" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8" fill="#fafaf9">security-guidance</text>
+  <text x="8" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" fill="#a8a29e">Local 0-token secret and bug scanner, always-on rules, and on-demand audit skill for AI coding agents.</text>
+</svg>

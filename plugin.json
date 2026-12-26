@@ -1,0 +1,10 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "security-guidance",
+  "displayName": "Security Guidance",
+  "description": "Proactive security guidance rule and on-demand audit skill covering injection, XSS, SSRF, hardcoded secrets, unsafe deserialization, weak crypto, and 25+ vulnerability classes.",
+  "suggestedPrompts": [
+    "Run a security review on my recent changes",
+    "Audit this file for injection, XSS, SSRF, and secret leaks"
+  ]
+}
